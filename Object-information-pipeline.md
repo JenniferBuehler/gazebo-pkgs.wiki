@@ -17,7 +17,7 @@ been set by *gazebo_state_plugins/launch/plugin_loader.launch*:
 ``rosed gazebo_state_plugins GazeboObjectInfo.yaml``
 
 * Pay attention to the topic set in the parameter *request_object_service*, as you will
-    need to use the same in Nodes 2) and 3). 
+    need to use the same in Node 2). 
 * *publish_world_objects* should be set to false because we are publishing the information
     from our fake object recognition. Setting this option to true is only for test purposes.
     When false, the setting of *world_objects_topic* will be ignored.
@@ -25,11 +25,11 @@ been set by *gazebo_state_plugins/launch/plugin_loader.launch*:
 
 **Node 2. Fake object recognition**
 
-The "fake object recognition" can be used to simulate a
-continuous recognition of some objects in the scene.
+The "fake object recognition" can be used to simulate
+recognition of objects in the scene.
 For each object recognized, it will send out an [object_msgs/Object][Object.msg]
 message which can be received by the MoveIt! collision object
-generator (Node 2 above).
+generator (Node 1 above).
 
 The continous recognition of selected objects is achieved by
 querying the Gazebo object information service (Node 1 above) to
@@ -64,10 +64,8 @@ or whichever other YAML file you decide to use in place of this default.
 
 * *recognize_object_service* is the service provided by this node and
     which is used by the command ``rosrun gazebo_test_tools fake_object_recognizer_cmd``.
-* *objects_topic* should be the same as for the MoveIt! collision object
-    generator (Node 2. above), where the ROS parameter is named *world_objects_topic*.
 * *request_object_service* has to be the same as
-    in the Gazebo object info service (see Node 1. above).
+    in the Gazebo object info service (see Node 1 above).
 
 
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
