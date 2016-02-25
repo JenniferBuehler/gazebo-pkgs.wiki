@@ -3,7 +3,7 @@ There is a dataflow of object information between those nodes, which are explain
 in the following.
 Particular notion is given to ROS parameters required to connect the data flow.
 
-[[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/ObjectDataFlowGazebo.png|Gazebo]]
+[[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/ObjectDataflowGazebo.png|Gazebo]]
 
 **Node 1. Gazebo object information service**
 
