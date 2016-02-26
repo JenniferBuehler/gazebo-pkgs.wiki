@@ -69,6 +69,11 @@ or whichever other YAML file you decide to use in place of this default.
 * *request_object_service* has to be the same as
     in the Gazebo object information service.
 
+*Important*   
+The fake object recognition only sends out the geometry of the object
+along with the *Object.msg* the **first time** the object is detected.
+Receiving nodes should remember the geometry, as all follow-up messages
+will only contain the current object *pose*.
 
 
 **Additional info**
