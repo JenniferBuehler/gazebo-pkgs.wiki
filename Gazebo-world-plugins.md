@@ -10,6 +10,8 @@ required world plugins in the gazebo .world file, but instead can
 specify the plugins to load in a .yaml file. 
 
 This plugin can be found in the package [gazebo_state_plugins][gazebo_state_plugins]. 
+The [wiki page for object information][object_info] illustrates an example world plugin
+which uses this world plugin loader.
 
 **Implementation**
 
@@ -52,3 +54,4 @@ but you do not need this for the basic grasp tutorial.
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [jaco_on_table_gazebo_controlled.launch]: https://github.com/JenniferBuehler/jaco-arm-pkgs/blob/master/jaco_tutorial/jaco_on_table/launch/jaco_on_table_gazebo_controlled.launch
+[object_info]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Object-information-and-recognition
