@@ -74,6 +74,13 @@ The fake object recognition only sends out the geometry of the object
 along with the *Object.msg* the **first time** the object is detected.
 Receiving nodes should remember the geometry, as all follow-up messages
 will only contain the current object *pose*.
+This means that only nodes which were already subscribed to */gazebo_objects* at
+the time the object recognition was triggered will have
+received the geometry.     
+The implementation of the fake object recogniser can still be improved to send out
+the geometry of all recognised objects for all new subscribers. However because the
+fake object recogniser is only a test tool at this stage, this is not of immediate priority.
+
 
 
 **Additional info**
@@ -125,7 +132,9 @@ The cube should now have ended up on the table:
 
 [[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/JacoGazeboCube.png|Gazebo]]
 
-**Step 4. "Recognize" the cube**
+**Step 4. Test gazebo object information service**
+
+Lets now test if the Gazebo object information service is working.
 
 You may use the same terminal which you just used to spawn the cube:
 
@@ -133,6 +142,35 @@ You may use the same terminal which you just used to spawn the cube:
 
 Details about the cube should be printed.
 
+**Step 5. "Recognize" the cube**
+
+Now that you know the Gazebo object information service is working, lets try
+to "recognize" the cube with the fake object recognizer,
+and set it to continuously publish information about the recognized object,
+until we tell the fake object recognizer to stop
+recognizing it.
+
+You can start the fake object recognition for "cube1" with the following command.
+You may use the same terminal you used to spawn the cube:
+
+``rosrun gazebo_test_tools fake_object_recognizer_cmd cube1 1``
+
+The last parameter (1="true") sets the fake object recognizer to
+repeatedly publish the most recent object information.
+
+This should print no errors. Now, see if the messages are being published (print only 5):
+
+``rostopic echo -n 5 /gazebo_objects``
+
+Note that only the object pose is included in the messages, as only the first
+message published contained the geometry, and we have missed that first message.
+This is explained with the node description above.
+
+**Step 6 [optional]. Test it with MoveIt!**
+
+The repository [moveit-pkgs][moveit-pkgs] includes a tutorial to test the pipeline
+with MoveIt!. See the tutorial on [this wiki page][moveit-pkgs-object-info] if you
+would like to try it out.
 
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
 [Object.msg]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/msg/Object.msg
@@ -145,3 +183,5 @@ Details about the cube should be printed.
 [world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
 [general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
+[moveit-pkgs]: https://github.com/JenniferBuehler/moveit-pkgs/
+[moveit-pkgs-object-info]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline
