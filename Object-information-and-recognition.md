@@ -2,7 +2,7 @@ The recognition of objects when working with Gazebo is handled by two nodes.
 There is a dataflow of object information between those nodes, which is explained
 in the following.
 
-[[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/ObjectDataflowGazebo.png|Gazebo]]
+[[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/ObjectDataflowGazebo.png|ObjectDataflow]]
 
 **Gazebo object information service**
 
@@ -69,14 +69,26 @@ or whichever other YAML file you decide to use in place of this default.
 * *request_object_service* has to be the same as
     in the Gazebo object information service.
 
+
+
+**Additional info**
+
+The Gazebo object information service also offers
+the functionality to publish *all* gazebo objects such that it continuously sends
+out *Object.msg* messages directly, without the
+"detour" around the fake object recognition. But we want more control, in that we
+want it to use *only* the objects which we have explicitly set
+as "recognized", and *only* for the duration as they have been set to be "recognized".
+This more closely mimicks the behaviour of a real object recognition system.
+
+
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
-[object_moveit]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_moveit
-[Object.msg]: https://github.com/JenniferBuehler/gazebo-pkgs/blob/master/object_msgs/msg/Object.msg
-[ObjectInfo.srv]: https://github.com/JenniferBuehler/gazebo-pkgs/blob/master/object_msgs/srv/ObjectInvo.srv
+[Object.msg]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/msg/Object.msg
+[ObjectInfo.srv]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/srv/ObjectInvo.srv
 [RecognizedObject.msg]: http://docs.ros.org/jade/api/object_recognition_msgs/html/msg/RecognizedObject.html
 [object_recognition_msgs]: http://wiki.ros.org/object_recognition_msgs
 [CollisionObject.msg]: http://docs.ros.org/jade/api/moveit_msgs/html/msg/CollisionObject.html
-[object_msgs]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_msgs
+[object_msgs]: https://github.com/JenniferBuehler/general-message-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
 [world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
 [general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
