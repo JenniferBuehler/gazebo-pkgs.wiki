@@ -166,6 +166,17 @@ Note that only the object pose is included in the messages, as only the first
 message published contained the geometry, and we have missed that first message.
 This is explained with the node description above.
 
+Now, stop the object recognition (simulate that the robot cannot see the object
+any more):
+
+``rosrun gazebo_test_tools fake_object_recognizer_cmd cube1 0``
+
+And try again to receive messages:
+
+``rostopic echo /gazebo_objects``
+
+Now, no messages should be printed any more.
+
 **Step 6 [optional]. Test it with MoveIt!**
 
 The repository [moveit-pkgs][moveit-pkgs] includes a tutorial to test the pipeline
