@@ -6,8 +6,9 @@ in the following.
 
 **Gazebo object information service**
 
-The "Gazebo object information service" is a Gazebo plugin provided in the library
-*libgazebo_object_info.so*, which is included in the package [gazebo_state_plugins][gazebo_state_plugins].
+The "Gazebo object information service" is a Gazebo *world* plugin provided in the library
+*libgazebo_object_info.so*, which is included in the package [gazebo_state_plugins][gazebo_state_plugins]
+(see also [the world plugins wiki page][world_plugins]).
 It provides a ROS service which can be used to request object information.
 
 Check the following ROS parameters which are set by *gazebo_state_plugins/launch/plugin_loader.launch*:
@@ -76,3 +77,4 @@ or whichever other YAML file you decide to use in place of this default.
 [CollisionObject.msg]: http://docs.ros.org/jade/api/moveit_msgs/html/msg/CollisionObject.html
 [object_msgs]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
+[world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins

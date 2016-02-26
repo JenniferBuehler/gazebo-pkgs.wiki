@@ -1,7 +1,7 @@
 Some packages which work with Gazebo depend on *Gazebo plugins* to be loaded.
 
 Some plugins will need to be loaded as Gazebo "World" plugins, which normally
-have to be listed in the Gazebo "*.world" file. However I considered this
+have to be listed in the Gazebo "world" file. However I considered this
 inconvenient because that prohibits use of many already existing Gazebo
 worlds which are shipped with [gazebo_ros][gazebo_ros]. So I added a Gazebo
 "System" plugin, called *libgazebo_plugin_loader.so* which can work around this:
