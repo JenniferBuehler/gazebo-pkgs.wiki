@@ -87,6 +87,53 @@ as "recognized", and *only* for the duration as they have been set to be "recogn
 This more closely mimicks the behaviour of a real object recognition system.
 
 
+### Testing with the example Jaco hand
+
+The following describes how to test the pipeline using the example robot consisting
+of a Jaco arm mounted on a table. You can obtain the packages from the repository [jaco-arm-pkgs][jaco-arm-pkgs].
+
+**Step 1. Load required parameters for object information service and fake object recognition**
+
+``roslaunch gazebo_test_tools gazebo_fake_object_recognition.launch``
+
+This sets the required ROS parameters for loading the Gazebo "World plugin" (see also
+[this wiki page][world_plugins]), which will be needed as soon as Gazebo is launched.
+
+**Step 2. Launch the Jaco arm in Gazebo**
+
+In a new terminal, launch the robot with the following launch file:
+
+``roslaunch jaco_on_table jaco_on_table_gazebo_controlled.launch``
+
+**Step 3. Spawn a cube**
+
+Spawn a cube named "cube1" into the gazebo world, and 
+drop it at height *z=1* so that it falls on the table.
+If the robot moved away from the origin, change the x
+and y coordinates slightly.
+
+Open a new terminal and spawn the cube:
+
+``rosrun gazebo_test_tools cube_spawner cube1 0 0 1``
+
+This test spawner takes as agruments:
+
+* the name of the cube which you must use later to refer to it
+* The x,y,z coordinates where to spawn the cube
+
+The cube should now have ended up on the table:
+
+[[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/JacoGazeboCube.png|Gazebo]]
+
+**Step 4. "Recognize" the cube**
+
+You may use the same terminal which you just used to spawn the cube:
+
+``rosrun gazebo_state_plugins gazebo_request_object_info cube1``
+
+Details about the cube should be printed.
+
+
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
 [Object.msg]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/msg/Object.msg
 [ObjectInfo.srv]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/srv/ObjectInvo.srv
@@ -97,3 +144,4 @@ This more closely mimicks the behaviour of a real object recognition system.
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
 [world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
 [general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
+[jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs

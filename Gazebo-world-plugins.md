@@ -9,7 +9,7 @@ The plugin can load other world plugins at runtime, so you do not have to specif
 required world plugins in the gazebo .world file, but instead can 
 specify the plugins to load in a .yaml file. 
 
-This plugin can be found in the package [gazebo_state_plugins][gazebo_state_plugins]. 
+This plugin can be found in the package [gazebo_world_plugin_loader][gazebo_world_plugin_loader]. 
 The [wiki page for object information][object_info] illustrates an example world plugin
 which uses this world plugin loader.
 
@@ -44,12 +44,11 @@ world_plugins:
 ```
 
 There is also a plugin called *gazebo_map_publisher* which you only need if
-you would like gazebo to publish a 2D grid occupancy map of the world as well,
-but you do not need this for the basic grasp tutorial. 
-
+you would like gazebo to publish a 2D grid occupancy map of the world as well. 
 
 
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
+[gazebo_world_plugin_loader]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_world_plugin_loader
 [object_msgs]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
