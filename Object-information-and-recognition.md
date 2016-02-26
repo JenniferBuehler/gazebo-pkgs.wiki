@@ -114,10 +114,8 @@ In a new terminal, launch the robot with the following launch file:
 
 **Step 3. Spawn a cube**
 
-Spawn a cube named "cube1" into the gazebo world, and 
+Spawn a cube named "cube1" into the gazebo world. For example, 
 drop it at height *z=1* so that it falls on the table.
-If the robot moved away from the origin, change the x
-and y coordinates slightly.
 
 Open a new terminal and spawn the cube:
 
@@ -127,8 +125,6 @@ This test spawner takes as agruments:
 
 * the name of the cube which you must use later to refer to it
 * The x,y,z coordinates where to spawn the cube
-
-The cube should now have ended up on the table:
 
 [[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/JacoGazeboCube.png|Gazebo]]
 
