@@ -28,7 +28,8 @@ Check the following ROS parameters which are set by *gazebo_state_plugins/launch
 The "fake object recognition" can be used to simulate
 recognition of objects in the scene.
 For each object recognized, it will send out an [object_msgs/Object][Object.msg]
-message which can be received by any other node which processes recognized objects.
+message (to be found in repository [general-message-pkgs][general-message-pkgs])
+which can be received by any other node which processes recognized objects.
 
 The "fake" recognition of selected objects is achieved by
 querying the Gazebo object information service to
@@ -78,3 +79,4 @@ or whichever other YAML file you decide to use in place of this default.
 [object_msgs]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
 [world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
+[general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
