@@ -171,11 +171,12 @@ any more):
 
 ``rosrun gazebo_test_tools fake_object_recognizer_cmd cube1 0``
 
-And try again to receive messages:
+The 0 stands for "false" and switches off the object recognition for this object.
+Now, try again to receive messages:
 
 ``rostopic echo /gazebo_objects``
 
-Now, no messages should be printed any more.
+Now, no messages should be printed any more. Exit with Ctrl+C.
 
 **Step 6 [optional]. Test it with MoveIt!**
 
