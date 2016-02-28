@@ -20,9 +20,9 @@ An object is detected as "grasped" as soon as two opposing forces are applied *b
 on an object. The object is then fixed to the palm or hand link. As soon as this criterion does 
 not hold any more (e.g. the gripper opens), the object is detached again.
 
-This plugin has no dependencies on ROS. It can run in the background and works automatically
-for all objects grasped such that the gripper applies two opposing forces (tolerances for the
-criterion "opposing" can be set in the source code, it is planned to make this a parameter as well).
+This plugin has no dependencies on ROS. It can run in the background and automatically
+attaches all objects grasped by the gripper links (tolerances for the
+criterion "opposing" can be set in the source code, but it is planned to make this a parameter as well).
  
 The implementation is a **model plugin**, so you have to load the model plugin from the robot URDF:
  
