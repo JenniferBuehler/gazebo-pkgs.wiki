@@ -54,7 +54,7 @@ window. In the "World" tab, expand "Models" to find your robot, then expand this
 (some joints are listed there as well). You can click on them to highlight them in Gazebo. For example,
 for the Jaco robot on the table, it looks like this:
 
-[[https://github.com/JenniferBuehler/graspit-pkgs/wiki/images/JacoGazeboLinkNames.png|JacoLinkNames]]
+[[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/JacoGazeboLinkNames.png|JacoLinkNames]]
 
 
 [gazebo_grasp_plugin]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_grasp_plugin
