@@ -57,8 +57,8 @@ for the Jaco robot on the table, it looks like this:
 [[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/JacoGazeboLinkNames.png|JacoLinkNames]]
 
 The palm link is the link to which the object will be attached, therefore it should be the link
-before the gripper joints. There should be *no other movable joints* between
-the palm link and the gripper joints. While it would still work in terms of attaching the object, 
+before the gripper joints. **There should be no other movable joints between
+the palm link and the gripper joints**. While it would still work in terms of attaching the object, 
 if any joints in-between palm link and gripper joints move, the object would move out of the grip.
 
 **Grasp tutorials**
