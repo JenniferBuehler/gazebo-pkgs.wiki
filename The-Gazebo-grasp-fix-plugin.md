@@ -45,7 +45,7 @@ The implementation is a **model plugin**, so you have to load the model plugin f
 **Important**
 
 The link names you specify are *not necessarily* the ones which are published on /tf, if you are
-using ROS! They must be the link names used in Gazebo.
+using ROS. They **must be the link names used in Gazebo**.
 Gazebo joins chains of fixed links into one, so if you have a chain of several links joined by
 fixed joints, it will become one single link in Gazebo, and the name may change. To find out
 which link names you have to put into the ``<palm_link>`` and ``<gripper_link>`` tags, it is easiest
