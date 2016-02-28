@@ -1,5 +1,6 @@
-The following describes how to test the pipeline using the example robot consisting
-of a Jaco arm mounted on a table. You can obtain the packages from the repository [jaco-arm-pkgs][jaco-arm-pkgs].
+The following describes how to test the [object information pipeline][object_info_pipeline] using the example robot consisting
+of a Jaco arm mounted on a table. You can obtain the packages for the Jaco arm
+from the repository [jaco-arm-pkgs][jaco-arm-pkgs].
 
 **Step 1. Load required parameters for object information service and fake object recognition**
 
@@ -79,8 +80,9 @@ Now, no messages should be printed any more. Exit with Ctrl+C.
 **Step 6 [optional]. Test it with MoveIt!**
 
 The repository [moveit-pkgs][moveit-pkgs] includes a tutorial to test the pipeline
-with MoveIt!. See the tutorial on [this wiki page][moveit-pkgs-object-info] if you
+with MoveIt!. See the tutorial on [this wiki page][moveit-pkgs-object-info-tutorial] if you
 would like to try it out.
+
 
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins 
 [Object.msg]: https://github.com/JenniferBuehler/general-message-pkgs/blob/master/object_msgs/msg/Object.msg
@@ -95,3 +97,5 @@ would like to try it out.
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [moveit-pkgs]: https://github.com/JenniferBuehler/moveit-pkgs/
 [moveit-pkgs-object-info]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline
+[moveit-pkgs-object-info-tutorial]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline-tutorial
+[object_info_pipeline]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Object-information-and-recognition
