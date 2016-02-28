@@ -49,7 +49,7 @@ using ROS! They must be the link names used in Gazebo.
 Gazebo joins chains of fixed links into one, so if you have a chain of several links joined by
 fixed joints, it will become one single link in Gazebo, and the name may change. To find out
 which link names you have to put into the ``<palm_link>`` and ``<gripper_link>`` tags, it is easiest
-if you just launch Gazebo, and look up how the links are called on the left-hand side properties
+if you just launch your robot in Gazebo, and look up how the links are called on the left-hand side properties
 window. In the "World" tab, expand "Models" to find your robot, then expand this to see the links of your robot
 (some joints are listed there as well). You can click on them to highlight them in Gazebo. For example,
 for the Jaco robot on the table, it looks like this:
@@ -57,5 +57,12 @@ for the Jaco robot on the table, it looks like this:
 [[https://github.com/JenniferBuehler/gazebo-pkgs/wiki/images/JacoGazeboLinkNames.png|JacoLinkNames]]
 
 
+**Grasp tutorials**
+
+There is a tutorial in the [grasp-execution-pkgs wiki][grasp_execution_jaco_tutorial] which demonstrates
+the use of this plugin with the Jaco example in [jaco-arm-pkgs][jaco-arm-pkgs].
+
 [gazebo_grasp_plugin]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_grasp_plugin
 [gazebo_Gripper]: https://osrf-distributions.s3.amazonaws.com/gazebo/api/dev/classgazebo_1_1physics_1_1Gripper.html
+[grasp_execution_jaco_tutorial]: https://github.com/JenniferBuehler/grasp-execution-pkgs/wiki/Grasping-with-Jaco-in-Gazebo
+[jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
