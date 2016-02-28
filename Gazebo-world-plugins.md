@@ -1,9 +1,8 @@
 Some packages which work with Gazebo depend on *Gazebo plugins* to be loaded.
-
-Some plugins will need to be loaded as Gazebo "World" plugins, which normally
-have to be listed in the Gazebo "world" file. However I considered this
+Some of these plugins will need to be loaded as Gazebo "World" plugins, which normally
+have to be listed in the Gazebo "world" file. However I consider this a bit
 inconvenient because that prohibits use of many already existing Gazebo
-worlds which are shipped with [gazebo_ros][gazebo_ros]. So I added a Gazebo
+worlds, e.g. the ones shipped with [gazebo_ros][gazebo_ros]. So I added a Gazebo
 "System" plugin, called *libgazebo_plugin_loader.so* which can work around this:
 The plugin can load other world plugins at runtime, so you do not have to specify the
 required world plugins in the gazebo .world file, but instead can 
@@ -32,9 +31,10 @@ This YAML file is used by default by the tutorial files and can be used as a tem
 
 ``rosed gazebo_state_plugins WorldPlugins.yaml``
 
-Make sure the *gazebo_object_info* plugin is loaded, which is
-needed to request information (e.g. position and shape) of
-the cube to grasp from Gazebo:
+In this example the *gazebo_object_info* plugin is loaded (the "object information
+service" [also described on this wiki][object_info_wiki]), which can be used to
+to request information (e.g. position and shape) of objects in Gazebo:
+
 
 ```yaml
 world_name: "default"
@@ -45,7 +45,6 @@ world_plugins:
 
 There is also a plugin called *gazebo_map_publisher* which you only need if
 you would like gazebo to publish a 2D grid occupancy map of the world as well. 
-
 
 [object_msgs]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
