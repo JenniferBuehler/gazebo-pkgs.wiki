@@ -2,13 +2,13 @@ The package [gazebo_state_plugins][gazebo_state_plugins] contains a collection o
 "World" plugins which can be used to share information about the World in Gazebo with other
 ROS nodes.
 
-See also the package [gazebo_world_plugin_loader][gazebo_world_plugin_loader_wiki] which is required
-to load the world plugins.
+The package [gazebo_world_plugin_loader][gazebo_world_plugin_loader_wiki] can be used to 
+to load the world plugins, alternatively to specifying the plugins to be loaded in the Gazebo world file.
 
-The package [gazebo_state_plugins][gazebo_state_plugins] offers the "Gazebo object information service"
-which is required in the object information pipeline. Please refer to [the wiki about the object information pipeline][object_info_wiki]
+The package [gazebo_state_plugins][gazebo_state_plugins] offers the "Gazebo object information service".
+Please refer to [the wiki about the object information pipeline][object_info_wiki]
 for more details about this plugin and how it works together with the "fake object recognizer"
-in package [gazebo_test_toosl][gazebo_test_tools].
+which you can find in package [gazebo_test_toosl][gazebo_test_tools].
 
 [gazebo_test_tools]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_test_tools
 [gazebo_state_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_state_plugins

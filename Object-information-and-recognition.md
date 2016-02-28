@@ -7,8 +7,8 @@ in the following.
 **Gazebo object information service**
 
 The "Gazebo object information service" is a Gazebo *world* plugin provided in the library
-*libgazebo_object_info.so*, which is included in the package [gazebo_state_plugins][gazebo_state_plugins]
-(see also [the world plugins wiki page][world_plugins]).
+*libgazebo_object_info.so*, which is included in the package [gazebo_state_plugins][gazebo_state_plugins_wiki]
+(see also [the gazebo_world_plugin_loader wiki page][gazebo_world_plugin_loader_wiki]).
 It provides a ROS service which can be used to request object information.
 
 Check the following ROS parameters which are set by *gazebo_state_plugins/launch/plugin_loader.launch*:
@@ -25,7 +25,7 @@ Check the following ROS parameters which are set by *gazebo_state_plugins/launch
 
 **Fake object recognition**
 
-The "fake object recognition" can be used to simulate
+The "fake object recognition" in package [gazebo_test_tools][gazebo_test_tools] can be used to simulate
 recognition of objects in the scene.
 For each object recognized, it will send out an [object_msgs/Object][Object.msg]
 message (to be found in repository [general-message-pkgs][general-message-pkgs])
@@ -102,8 +102,10 @@ This more closely mimicks the behaviour of a real object recognition system.
 [CollisionObject.msg]: http://docs.ros.org/jade/api/moveit_msgs/html/msg/CollisionObject.html
 [object_msgs]: https://github.com/JenniferBuehler/general-message-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
-[world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
+[gazebo_world_plugin_loader_wiki]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
 [general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [moveit-pkgs]: https://github.com/JenniferBuehler/moveit-pkgs/
 [moveit-pkgs-object-info]: https://github.com/JenniferBuehler/moveit-pkgs/wiki/Object-information-pipeline
+[gazebo_test_tools]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_test_tools
+[gazebo_state_plugins_wiki]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/The-gazebo_state_plugins-package

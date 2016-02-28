@@ -7,7 +7,7 @@ from the repository [jaco-arm-pkgs][jaco-arm-pkgs].
 ``roslaunch gazebo_test_tools gazebo_fake_object_recognition.launch``
 
 This sets the required ROS parameters for loading the Gazebo "World plugin" (see also
-[this wiki page][world_plugins]), which will be needed as soon as Gazebo is launched.
+[this wiki page][gazebo_world_plugin_loader_wiki]), which will be needed as soon as Gazebo is launched.
 
 **Step 2. Launch the Jaco arm in Gazebo**
 
@@ -92,7 +92,7 @@ would like to try it out.
 [CollisionObject.msg]: http://docs.ros.org/jade/api/moveit_msgs/html/msg/CollisionObject.html
 [object_msgs]: https://github.com/JenniferBuehler/general-message-pkgs/tree/master/object_msgs
 [gazebo_ros]: http://wiki.ros.org/gazebo_ros
-[world_plugins]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
+[gazebo_world_plugin_loader]: https://github.com/JenniferBuehler/gazebo-pkgs/wiki/Gazebo-world-plugins
 [general-message-pkgs]: https://github.com/JenniferBuehler/general-message-pkgs
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
 [moveit-pkgs]: https://github.com/JenniferBuehler/moveit-pkgs/
