@@ -7,6 +7,7 @@ packages in the gazebo-pkgs repository.
 * [eigen_conversions][eigen_conversions]
 * [roslint][roslint] (only while the packages are still in beta)
 * My repository [general-message-pkgs][general-message-pkgs]
+* My repository [convenience-pkgs][convenience-pkgs]
 * This repository [gazebo-pkgs][gazebo-pkgs]
 
 **Optionally (for the tutorials)**
@@ -33,6 +34,7 @@ Add the required git repositories to your catkin workspace:
 ```
 cd <your-catkin-ws>/src
 git clone https://github.com/JenniferBuehler/general-message-pkgs.git
+git clone https://github.com/JenniferBuehler/convenience-pkgs.git
 git clone https://github.com/JenniferBuehler/gazebo-pkgs.git
 ```
 
@@ -58,6 +60,7 @@ catkin_make
 [kinova_ros]: https://github.com/Kinovarobotics/kinova-ros
 [common_sensors]: https://github.com/JenniferBuehler/common-sensors
 [gazebo-pkgs]: https://github.com/JenniferBuehler/gazebo-pkgs
+[convenience-pkgs]: https://github.com/JenniferBuehler/convenience-pkgs
 [eigen_conversions]: http://wiki.ros.org/eigen_conversions
 [roslint]: http://wiki.ros.org/roslint
 
