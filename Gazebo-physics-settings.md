@@ -35,6 +35,6 @@ Which has a field in which you can set the ODE physics properties:
 
 An example client which uses this service to set some default settings can be used:
 
-`` rosrun jaco_gazebo set_gazebo_physics_client``
+`` rosrun gazebo_test_tools set_gazebo_physics_client``
 
 
