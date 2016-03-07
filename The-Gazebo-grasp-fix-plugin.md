@@ -81,7 +81,7 @@ Notes:
 * ``<disable_collisions_on_attach>`` can be used for the following:
         When an object is attached, collisions with it may be disabled, in case the
         robot still keeps wobbling.
-* ``<contact_topic>`` is the gazebo topic of contacts. Should normally be left at *__default_topic__*.
+* ``<contact_topic>`` is the gazebo topic of contacts. Should normally be left at *\_\_default_topic\_\_*.
 
 
 
