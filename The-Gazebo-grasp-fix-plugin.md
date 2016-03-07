@@ -34,9 +34,9 @@ The implementation is a **model plugin**, so you have to load the model plugin f
        <gripper_link> finger_index_link_2 </gripper_link>
        <gripper_link> ... </gripper_link>
        <forces_angle_tolerance>100</forces_angle_tolerance>
-       <update_rate>5</update_rate>
-       <grip_count_threshold>5</grip_count_threshold>
-       <max_grip_count>10</max_grip_count>
+       <update_rate>4</update_rate>
+       <grip_count_threshold>4</grip_count_threshold>
+       <max_grip_count>8</max_grip_count>
        <release_tolerance>0.005</release_tolerance>
        <disable_collisions_on_attach>false</disable_collisions_on_attach>
        <contact_topic>__default_topic__</contact_topic>
@@ -44,7 +44,7 @@ The implementation is a **model plugin**, so you have to load the model plugin f
 </gazebo>
 ```
 
-Notes:
+Description of the arguments:
 
 * ``<palm_link>`` has to be the link to which the finger joints are attached.
 * ``<gripper_link>`` tags have to include *all* link names of the gripper/hand which are used to
