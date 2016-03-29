@@ -29,10 +29,13 @@ The implementation is a **model plugin**, so you have to load the model plugin f
 ```xml
 <gazebo>
    <plugin name="gazebo_grasp_fix" filename="libgazebo_grasp_fix.so">
-       <palm_link> hand_link_name  </palm_link>
-       <gripper_link> finger_index_link_1 </gripper_link>
-       <gripper_link> finger_index_link_2 </gripper_link>
-       <gripper_link> ... </gripper_link>
+        <arm>
+           <arm_name>name-of-arm</arm_name>
+           <palm_link> hand_link_name  </palm_link>
+           <gripper_link> finger_index_link_1 </gripper_link>
+           <gripper_link> finger_index_link_2 </gripper_link>
+           <gripper_link> ... </gripper_link>
+        </arm>
        <forces_angle_tolerance>100</forces_angle_tolerance>
        <update_rate>4</update_rate>
        <grip_count_threshold>4</grip_count_threshold>
@@ -46,10 +49,12 @@ The implementation is a **model plugin**, so you have to load the model plugin f
 
 Description of the arguments:
 
-* ``<palm_link>`` has to be the link to which the finger joints are attached.
-* ``<gripper_link>`` tags have to include *all* link names of the gripper/hand which are used to
-    actively grasp objects (these are the links which determine whether a "grasp" exists according to 
-    above described criterion).
+* ``<arm>`` contains a collections of specification for each arm which can grasp one object (there may be several ``<arm>`` tags):
+    * ``<arm_name>`` is the name of this arm. Has to be unique.
+    * ``<palm_link>`` has to be the link to which the finger joints are attached.
+    * ``<gripper_link>`` tags have to include *all* link names of the gripper/hand which are used to
+        actively grasp objects (these are the links which determine whether a "grasp" exists according to 
+        above described criterion).
 * ``<update_rate>`` is the rate at which all contact points are checked against the "gripping criterion".
       Note that in-between such updates, existing contact points may be collected at
       a higher rate (the Gazebo world update rate). The ``update_rate`` is only the rate at
