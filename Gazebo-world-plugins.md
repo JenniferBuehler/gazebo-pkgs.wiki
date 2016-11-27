@@ -16,7 +16,7 @@ which uses this world plugin loader.
 
 Gazebo (or gzserver) has to be launched with the argument
 
-``gzserver -s libgazebo_plugin_loader.so``
+``gzserver -s libgazebo_world_plugin_loader.so``
 
 to load the plugin.
 The [gazebo_ros][gazebo_ros] launch files (e.g. *empty_world.launch*)
