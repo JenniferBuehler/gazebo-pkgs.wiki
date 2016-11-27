@@ -7,7 +7,7 @@ from the repository [jaco-arm-pkgs][jaco-arm-pkgs].
 ``roslaunch gazebo_test_tools gazebo_fake_object_recognition.launch``
 
 This sets the required ROS parameters for loading the Gazebo "World plugin" (see also
-[this wiki page][gazebo_world_plugin_loader_wiki]), which will be needed as soon as Gazebo is launched.
+[this wiki page][gazebo_world_plugin_loader]), which will be needed as soon as Gazebo is launched.
 
 **Step 2. Launch the Jaco arm in Gazebo**
 
