@@ -5,6 +5,7 @@ packages in the gazebo-pkgs repository.
 
 * [gazebo_ros][gazebo_ros]
 * [eigen_conversions][eigen_conversions]
+* [object_recognition_msgs][object_recognition_msgs]
 * [roslint][roslint] (only while the packages are still in beta)
 * My repository [general-message-pkgs][general-message-pkgs]
 * This repository [gazebo-pkgs][gazebo-pkgs]
@@ -25,6 +26,7 @@ On Ubuntu/debian, you may install the ROS packages using the package manager
 sudo apt-get install \
     ros-<distro>-gazebo-ros \
     ros-<distro>-eigen-conversions \
+    ros-<distro>-object-recognition-msgs \
     ros-<distro>-roslint
 ```
 
@@ -60,4 +62,4 @@ catkin_make
 [gazebo-pkgs]: https://github.com/JenniferBuehler/gazebo-pkgs
 [eigen_conversions]: http://wiki.ros.org/eigen_conversions
 [roslint]: http://wiki.ros.org/roslint
-
+[object_recognition_msgs]: http://wiki.ros.org/object_recognition_msgs
