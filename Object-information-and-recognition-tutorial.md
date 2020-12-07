@@ -1,6 +1,6 @@
 The following describes how to test the [object information pipeline][object_info_pipeline] using the example robot consisting
 of a Jaco arm mounted on a table. You can obtain the packages for the Jaco arm
-from the repository [jaco-arm-pkgs][jaco-arm-pkgs].
+from the repository [jaco-arm-pkgs][jaco-arm-pkgs] (follow the install instructions on the wiki there).
 
 **Step 1. Load required parameters for object information service and fake object recognition**
 
