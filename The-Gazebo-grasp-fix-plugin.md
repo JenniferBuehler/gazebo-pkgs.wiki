@@ -111,10 +111,12 @@ if any joints in-between palm link and gripper joints move, the object would mov
 
 **Grasp tutorials**
 
-There is a tutorial in the [grasp-execution-pkgs wiki][grasp_execution_jaco_tutorial] which demonstrates
-the use of this plugin with the Jaco example in [jaco-arm-pkgs][jaco-arm-pkgs].
+There is a tutorial in the [jaco-arm-pkgs wiki][jaco-grasp-tutorial] which demonstrates
+the use of this plugin with the Jaco arm in [jaco-arm-pkgs][jaco-arm-pkgs].
+A similar (more advanced) tutorial can be found in the [grasp-execution-pkgs wiki][grasp_execution_jaco_tutorial] .
 
 [gazebo_grasp_plugin]: https://github.com/JenniferBuehler/gazebo-pkgs/tree/master/gazebo_grasp_plugin
 [gazebo_Gripper]: https://osrf-distributions.s3.amazonaws.com/gazebo/api/dev/classgazebo_1_1physics_1_1Gripper.html
 [grasp_execution_jaco_tutorial]: https://github.com/JenniferBuehler/grasp-execution-pkgs/wiki/Grasping-with-Jaco-in-Gazebo
 [jaco-arm-pkgs]: https://github.com/JenniferBuehler/jaco-arm-pkgs
+[jaco-grasp-tutorial]: https://github.com/JenniferBuehler/jaco-arm-pkgs/wiki/Jaco-example-in-Gazebo#executing-a-hand-crafted-grasp
